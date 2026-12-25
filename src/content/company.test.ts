@@ -16,6 +16,13 @@ describe('company コンテンツ', () => {
     expect(get('代表者')).toContain('稲垣 貴映');
   });
 
+  it('所在地は現在の本社住所を持つ', () => {
+    const address = company.profile.find((row) => row.label === '所在地');
+    expect(address?.value).toBe(
+      '〒101-0041 東京都千代田区神田須田町2丁目19番23号 Daiwa秋葉原ビル2F'
+    );
+  });
+
   it('従業員数は非掲載（会社概要に含めない）', () => {
     const labels = company.profile.map((row) => row.label);
     expect(labels).not.toContain('従業員数');
