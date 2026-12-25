@@ -28,7 +28,7 @@ export const company: Company = {
     { label: '代表者', value: '代表取締役 稲垣 貴映' },
     {
       label: '所在地',
-      value: '〒101-0041 東京都千代田区神田須田町2-2-2 神田須田町ビル8階',
+      value: '〒101-0041 東京都千代田区神田須田町2丁目19番23号 Daiwa秋葉原ビル2F',
     },
     {
       label: '事業内容',
